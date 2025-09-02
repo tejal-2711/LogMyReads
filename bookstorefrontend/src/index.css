@@ -1,0 +1,182 @@
+/* General page padding */
+.p-4 {
+  padding: 1rem;
+}
+
+.topbutton {
+  border-color: #a56174;
+  background-color: #e8c4ce;
+  box-shadow: #333;
+  font-family: cursive;
+  box-shadow: 0 8px 10px rgba(255, 182, 193, 0.4);
+  font-weight: 600;
+  color: #444f53;
+}
+
+.topbutton:hover {
+  background-color: #a56174;
+}
+
+/* Fancy heading for LogMyReads */
+h1 {
+  font-family: "Dancing Script", cursive;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #60429c; /* a rich purple */
+  text-align: center;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+.title {
+  font-family: "Brush Script MT", "Brush Script Std", cursive;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1b361f; /* a rich purple */
+  text-align: center;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+/* Subheading */
+h2 {
+  font-family: "Lucida Handwriting";
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #6b7280; /* soft gray */
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Optional: subtle underline or sparkle effect */
+h1::after {
+  display: block;
+  font-size: 1.5rem;
+  margin-top: 0.5rem;
+  color: #d97706;
+  animation: sparkle 1.5s infinite alternate;
+}
+
+.homeicon img {
+  height: 150px;
+  animation: sparkle 1.5s infinite alternate;
+}
+
+@keyframes sparkle {
+  0% {
+    transform: translateY(0px);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+.addButton {
+  background-color: #e1b3b9; /* light pink */
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 999px; /* pill shape */
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(255, 182, 193, 0.4);
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.addButton:hover {
+  background-color: #ffa6b8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(255, 182, 193, 0.5);
+}
+
+.addButton:active {
+  transform: scale(0.98);
+  box-shadow: 0 3px 6px rgba(255, 182, 193, 0.3);
+}
+
+div {
+  background-color: rgb(181, 229, 184);
+}
+/* Flex utilities */
+.flex {
+  display: flex;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.items-center {
+  align-items: center;
+}
+
+/* Heading */
+h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Add Book icon */
+a svg {
+  font-size: 2rem;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+
+a svg:hover {
+  color: #0ea5e9; /* hover to a lighter blue */
+}
+
+/* View Toggle Buttons */
+button {
+  background-color: #f3f4f6;
+  color: #333;
+  border: 1px solid #ccc;
+  padding: 0.5rem 1rem;
+  margin-right: 0.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #e2e8f0;
+}
+
+/* Book Table and Card Containers */
+.books-container {
+  margin-top: 1.5rem;
+}
+
+/* Spinner Centering */
+.spinner {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  a svg {
+    font-size: 1.5rem;
+  }
+
+  button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+  }
+}

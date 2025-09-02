@@ -1,0 +1,66 @@
+.recommend-section {
+  background-image: url("../images/books-bg-2.jpg");
+  padding: 3rem 2rem;
+  background-color: #98b8a7; /* deep sage green */
+  border-radius: 24px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  align-items: center;
+}
+
+.recommend-section h2 {
+  color: #252729;
+  font-size: 2rem;
+  margin: 0 auto 2rem auto; /* top, horizontal auto, bottom, auto */
+  text-align: center;
+  font-weight: 600;
+  background-color: #c1d4ca;
+  width: 400px;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+input {
+  border-radius: 6px;
+}
+
+.recButton {
+  background-color: rgb(189, 122, 186);
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.recommend-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  background-color: #e6cee7;
+}
+
+.recommend-card {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  background-color: #5a9c78; /* lighter sage tone */
+  padding: 1.5rem;
+  border-radius: 18px;
+  text-align: center;
+  border: 2px solid #535653;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 0 0 2px rgba(65, 64, 64, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recommend-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.recommend-card img {
+  max-width: 90px;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: 2px solid #d6e5dd; /* soft edge for better blending */
+}
+
+.recommend-card p {
+  color: #f0f8ff;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}

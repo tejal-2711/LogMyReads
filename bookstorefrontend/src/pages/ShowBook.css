@@ -1,0 +1,40 @@
+.show-book-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  font-family: Arial, sans-serif;
+}
+
+.show-book-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.book-detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.book-detail-row:last-child {
+  border-bottom: none;
+}
+
+.book-label {
+  font-weight: 600;
+  color: #374151;
+}
+
+.book-value {
+  color: #6b7280;
+  text-align: right;
+  max-width: 60%;
+  word-break: break-word;
+}
